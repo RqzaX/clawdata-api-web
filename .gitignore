@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor / tooling
+.cursor/
+
+# Captured traffic & generated artifacts (may contain sensitive tokens)
+captured_requests/
+generated_src/
+
+# Private blueprint (commercial / internal only)
+airdrop-bot-builder.md
